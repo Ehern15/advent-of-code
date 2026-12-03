@@ -1,0 +1,4 @@
+[tool.pytest.ini_options]
+# Every day lives in its own solution.py; importlib mode lets same-named files coexist.
+addopts = "--import-mode=importlib"
+python_files = ["solution.py"]
